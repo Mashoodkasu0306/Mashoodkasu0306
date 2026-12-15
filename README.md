@@ -1,9 +1,9 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Mashood%20Kasu&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Aspiring%20Data%20Scientist%20%E2%80%A2%20Python%20%26%20Full-Stack%20Developer&descAlignY=60&descSize=18" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Mashood%20Kasu&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Data%20Analyst%20Intern%20%E2%80%A2%20Aspiring%20Data%20Scientist%20%E2%80%A2%20Python%20Developer&descAlignY=60&descSize=18" width="100%"/>
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=700&lines=Computer+Science+Student;Building+Data+Science+%26+ML+Projects;Turning+raw+data+into+real+insights;Learning+by+building+%F0%9F%9A%80" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=750&lines=Data+Analyst+Intern;B.E.+CSE+(AI+%26+ML)+Student;Building+Data+Science+%26+ML+Projects;Turning+raw+data+into+real+insights" alt="Typing SVG" />
 </a>
 
 <br/>
@@ -17,17 +17,17 @@
 
 ## 👨‍💻 About Me
 
-I'm a Computer Science student who loves **Data Science, AI/ML, Python and Full-Stack Development**.
-I learn best by building, so I work with real-world data and ship practical projects end to end.
+I'm a **Data Analyst Intern** and a Computer Science (AI & ML) student with a strong interest in **Data Analysis, Machine Learning and Python development**.
+I work with real-world datasets and build projects end to end, from raw data and SQL to models and dashboards.
 
 | | |
 |---|---|
-| 🔭 **Building now** | Retail Pulse (E-Commerce Intelligence) & MediCompare (Medicine Comparison PWA) |
-| 🌱 **Learning** | ML, NLP & RAG, SQL/PostgreSQL, FastAPI, MLOps basics |
-| 👯 **Open to collaborate on** | Data Science, AI/ML, Python & full-stack projects with real datasets |
-| 🎯 **Looking for** | Internship opportunities & industry-level project experience |
-| 💬 **Ask me about** | Python, Django, SQL, Data Science, Full-Stack Development |
-| ⚡ **Fun fact** | I once built a slot machine game in Python just to get the odds right 🎰 |
+| 💼 **Role** | Data Analyst Intern |
+| 🎓 **Education** | B.E. Computer Science Engineering (AI & ML) |
+| 🔭 **Building now** | Retail Pulse (E-Commerce Intelligence) and MediCompare (Medicine Comparison PWA) |
+| 🌱 **Learning** | Machine Learning, NLP & RAG, SQL / PostgreSQL, FastAPI, MLOps basics |
+| 👯 **Open to collaborate on** | Data Science, AI/ML and Python projects with real datasets |
+| 💬 **Ask me about** | Python, SQL, Django, Data Analysis, Full-Stack Development |
 
 ---
 
@@ -63,13 +63,13 @@ Turns raw retail transactions into insights a shop owner can actually use.
 ### 💊 MediCompare
 **Medicine Composition & Price Comparison** *(in progress)*
 
-A PWA to find composition-equivalent medicines, compare prices per unit, and ask a source-grounded AI assistant. Built with a teammate.
+A PWA to find composition-equivalent medicines, compare price per unit, and ask a source-grounded AI assistant. Built with a teammate.
 
 - 🔎 Fuzzy search (typos, brands, salt names)
 - ⚖️ Rule-based equivalence engine
 - 🧾 NLP composition parser (regex vs spaCy)
 - 🔗 Record-linkage classifier
-- 🤖 RAG assistant with citations & safety refusals
+- 🤖 RAG assistant with citations and safety refusals
 - 📱 Installable PWA
 
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
@@ -89,21 +89,43 @@ A PWA to find composition-equivalent medicines, compare prices per unit, and ask
 
 ## ✅ Completed Projects
 
-<div align="center">
+<table>
+<tr>
+<td width="50%" valign="top">
 
-<a href="https://github.com/Sushilv-49/Campus_Link">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Sushilv-49&repo=Campus_Link&theme=tokyonight&hide_border=true" />
-</a>
-<a href="https://github.com/Mashoodkasu0306/Bank_management_system">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Mashoodkasu0306&repo=Bank_management_system&theme=tokyonight&hide_border=true" />
-</a>
+### 🌐 Campus_Link
+A LinkedIn-style networking platform for colleges.
 
-</div>
+- 👤 Student profiles
+- 🤝 Connections
+- 🔐 Authentication
+- 📱 Mobile and web application
 
-| Project | What it is | Tech |
-|---|---|---|
-| 🌐 **Campus_Link** | LinkedIn-style college networking platform with profiles, connections and authentication | Flutter • Kotlin • APIs |
-| 🏦 **Bank Management System** | Banking web app with user management, accounts, authentication and database management | Python • Django • MySQL/PostgreSQL • HTML • CSS |
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
+
+[🔗 View Repository](https://github.com/Sushilv-49/Campus_Link)
+
+</td>
+<td width="50%" valign="top">
+
+### 🏦 Bank Management System
+A banking web application with secure account handling.
+
+- 👤 User management
+- 💰 Account management
+- 🔐 Authentication
+- 🗄️ Database management
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+
+[🔗 View Repository](https://github.com/Mashoodkasu0306/Bank_management_system)
+
+</td>
+</tr>
+</table>
 
 ---
 
@@ -119,7 +141,7 @@ A PWA to find composition-equivalent medicines, compare prices per unit, and ask
 
 <img src="https://skillicons.dev/icons?i=django,react,tailwind,fastapi,flutter" />
 
-**Data Science & ML**
+**Data Analysis & ML**
 
 <img src="https://skillicons.dev/icons?i=numpy,pandas,sklearn" />
 <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" />
@@ -152,15 +174,13 @@ A PWA to find composition-equivalent medicines, compare prices per unit, and ask
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=Mashoodkasu0306&theme=tokyo-night&hide_border=true" />
 
-<img src="https://github-profile-trophy.vercel.app/?username=Mashoodkasu0306&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&row=1" />
-
 </div>
 
 > 📌 Language stats are generated automatically from my GitHub repositories.
 
 ---
 
-## 🗺️ My Learning Roadmap
+## 🗺️ Learning Roadmap
 
 ```text
  Python & SQL ──► NumPy & Pandas ──► Data Visualization ──► Statistics
@@ -178,7 +198,7 @@ A PWA to find composition-equivalent medicines, compare prices per unit, and ask
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/YOUR-LINKEDIN-ID)
 [![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR-EMAIL@example.com)
 
-*⭐ If you like my projects, drop a star. Always open to collaboration and internship opportunities!*
+*Open to collaboration, data projects and internship opportunities.*
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer" width="100%"/>
 
