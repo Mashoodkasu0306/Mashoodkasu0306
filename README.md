@@ -1,186 +1,185 @@
-# 👋 Hi, I'm Mashood Kasu
+<div align="center">
 
-### 🚀 Computer Science Student | Aspiring Data Scientist | Python & Full-Stack Developer
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Mashood%20Kasu&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Aspiring%20Data%20Scientist%20%E2%80%A2%20Python%20%26%20Full-Stack%20Developer&descAlignY=60&descSize=18" width="100%"/>
 
-I'm a Computer Science student interested in **Data Science, AI/ML, Python, and Full-Stack Development**.
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=700&lines=Computer+Science+Student;Building+Data+Science+%26+ML+Projects;Turning+raw+data+into+real+insights;Learning+by+building+%F0%9F%9A%80" alt="Typing SVG" />
+</a>
 
-I enjoy building practical projects, working with real-world data, and learning technologies by actually using them in projects.
+<br/>
 
----
+![Profile Views](https://komarev.com/ghpvc/?username=Mashoodkasu0306&label=Profile%20Views&color=0e75b6&style=for-the-badge)
+![Followers](https://img.shields.io/github/followers/Mashoodkasu0306?style=for-the-badge&logo=github&color=181717)
 
-## 💫 About Me
-
-🔭 **I’m currently working on**
-- 🌐 **Campus_Link** — a LinkedIn-style college networking platform built with Flutter & Kotlin
-- 🏦 **Bank Management System** — a banking web application built with Python & Django
-
-👯 **I’m looking to collaborate on**
-- Data Science projects
-- AI/ML projects
-- Python projects
-- Full-stack web applications
-- Projects involving real-world datasets
-
-🤝 **I’m looking for help with**
-- Building industry-level projects
-- Data Science & Analytics
-- AI/ML development
-- Internship opportunities
-
-🌱 **I’m currently learning**
-- Data Science
-- AI/ML
-- NumPy & Pandas
-- SQL
-- Django
-- Machine Learning
-
-💬 **Ask me about**
-- Python
-- Django
-- SQL
-- Data Science
-- Full-Stack Development
-
-⚡ **Fun fact**
-I once built a slot machine game in Python just to see if I could get the odds right 🎰
+</div>
 
 ---
 
-# 🧠 Tech Stack
+## 👨‍💻 About Me
 
-### 💻 Programming Languages
+I'm a Computer Science student who loves **Data Science, AI/ML, Python and Full-Stack Development**.
+I learn best by building, so I work with real-world data and ship practical projects end to end.
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-
-### 🌐 Web & Application Development
-
-![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
-
-### 📊 Data Science & AI
-
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![Google Colab](https://img.shields.io/badge/Google%20Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=black)
-![Kaggle](https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)
-
-### 🗄️ Databases
-
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-
-### 🛠️ Tools & Platforms
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white)
-![Canva](https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white)
+| | |
+|---|---|
+| 🔭 **Building now** | Retail Pulse (E-Commerce Intelligence) & MediCompare (Medicine Comparison PWA) |
+| 🌱 **Learning** | ML, NLP & RAG, SQL/PostgreSQL, FastAPI, MLOps basics |
+| 👯 **Open to collaborate on** | Data Science, AI/ML, Python & full-stack projects with real datasets |
+| 🎯 **Looking for** | Internship opportunities & industry-level project experience |
+| 💬 **Ask me about** | Python, Django, SQL, Data Science, Full-Stack Development |
+| ⚡ **Fun fact** | I once built a slot machine game in Python just to get the odds right 🎰 |
 
 ---
 
-# 🚀 Featured Projects
+## 🚧 Currently Building
 
-### 🌐 Campus_Link
+<table>
+<tr>
+<td width="50%" valign="top">
 
-A college-focused networking platform inspired by LinkedIn.
+### 🛒 Retail Pulse
+**E-Commerce Intelligence Platform** *(in progress)*
 
-**Tech:** Flutter • Kotlin • Backend APIs • Web Development
+Turns raw retail transactions into insights a shop owner can actually use.
 
-**Features include:**
-- 👤 Student profiles
-- 🤝 Connections
-- 🔐 Authentication
-- 🏫 College-focused networking
-- 📱 Mobile application
-- 🌐 Web application
+- 📦 SQL data pipeline (UCI Online Retail → PostgreSQL)
+- 📈 Sales forecasting
+- 👥 Customer segmentation (RFM + K-Means)
+- 🔁 Churn prediction
+- 🧺 Market basket analysis
+- 📊 Streamlit dashboard
+- 🧪 MLflow • Pytest • Docker
 
-🔗 [View Campus_Link](https://github.com/Sushilv-49/Campus_Link)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+
+[🔗 View Repository](https://github.com/Mashoodkasu0306/retail-pulse)
+
+</td>
+<td width="50%" valign="top">
+
+### 💊 MediCompare
+**Medicine Composition & Price Comparison** *(in progress)*
+
+A PWA to find composition-equivalent medicines, compare prices per unit, and ask a source-grounded AI assistant. Built with a teammate.
+
+- 🔎 Fuzzy search (typos, brands, salt names)
+- ⚖️ Rule-based equivalence engine
+- 🧾 NLP composition parser (regex vs spaCy)
+- 🔗 Record-linkage classifier
+- 🤖 RAG assistant with citations & safety refusals
+- 📱 Installable PWA
+
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![spaCy](https://img.shields.io/badge/spaCy-09A3D5?style=flat-square&logo=spacy&logoColor=white)
+
+[🔗 View Repository](https://github.com/Mashoodkasu0306/MediCompare)
+
+</td>
+</tr>
+</table>
+
+> 💡 **Design rule in MediCompare:** *rules decide equivalence, ML assists, the LLM only explains verified data.*
 
 ---
 
-### 🏦 Bank Management System
+## ✅ Completed Projects
 
-A banking management web application developed using Python and Django.
+<div align="center">
 
-**Tech:** Python • Django • MySQL/PostgreSQL • HTML • CSS
+<a href="https://github.com/Sushilv-49/Campus_Link">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Sushilv-49&repo=Campus_Link&theme=tokyonight&hide_border=true" />
+</a>
+<a href="https://github.com/Mashoodkasu0306/Bank_management_system">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Mashoodkasu0306&repo=Bank_management_system&theme=tokyonight&hide_border=true" />
+</a>
 
-**Focus areas:**
-- 👤 User management
-- 🏦 Banking operations
-- 💰 Account management
-- 🔐 Authentication
-- 🗄️ Database management
+</div>
 
-🔗 [View Bank Management System](https://github.com/Mashoodkasu0306/Bank_management_system)
+| Project | What it is | Tech |
+|---|---|---|
+| 🌐 **Campus_Link** | LinkedIn-style college networking platform with profiles, connections and authentication | Flutter • Kotlin • APIs |
+| 🏦 **Bank Management System** | Banking web app with user management, accounts, authentication and database management | Python • Django • MySQL/PostgreSQL • HTML • CSS |
 
 ---
 
-# 📊 GitHub Stats
+## 🧠 Tech Stack
+
+<div align="center">
+
+**Languages**
+
+<img src="https://skillicons.dev/icons?i=python,java,c,js,html,css,kotlin,dart" />
+
+**Web & Frameworks**
+
+<img src="https://skillicons.dev/icons?i=django,react,tailwind,fastapi,flutter" />
+
+**Data Science & ML**
+
+<img src="https://skillicons.dev/icons?i=numpy,pandas,sklearn" />
+<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" />
+<img src="https://img.shields.io/badge/MLflow-0194E2?style=for-the-badge&logo=mlflow&logoColor=white" />
+<img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" />
+<img src="https://img.shields.io/badge/Google_Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=black" />
+
+**Databases**
+
+<img src="https://skillicons.dev/icons?i=mysql,postgres" />
+
+**Tools & DevOps**
+
+<img src="https://skillicons.dev/icons?i=git,github,githubactions,docker,vscode,jira" />
+<img src="https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white" />
+<img src="https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white" />
+
+</div>
+
+---
+
+## 📊 GitHub Stats
 
 <div align="center">
 
 <img src="https://github-readme-stats.vercel.app/api?username=Mashoodkasu0306&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" height="180"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mashoodkasu0306&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" height="180"/>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Mashoodkasu0306&theme=tokyonight&hide_border=true" height="180"/>
-
-</div>
-
----
-
-# 💻 Most Used Languages
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mashoodkasu0306&layout=compact&theme=tokyonight&hide_border=true&langs_count=10" />
-
-</div>
-
-> 📌 Language statistics are automatically generated from the code in my GitHub repositories.
-
----
-
-# 📈 GitHub Activity
-
-<div align="center">
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=Mashoodkasu0306&theme=tokyonight&hide_border=true" />
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=Mashoodkasu0306&theme=tokyo-night&hide_border=true" />
-
-</div>
-
----
-
-# 🏆 GitHub Trophies
-
-<div align="center">
 
 <img src="https://github-profile-trophy.vercel.app/?username=Mashoodkasu0306&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&row=1" />
 
 </div>
 
+> 📌 Language stats are generated automatically from my GitHub repositories.
+
 ---
 
-# 📚 Currently Learning
+## 🗺️ My Learning Roadmap
 
 ```text
-Data Science
-     ↓
-Python & SQL
-     ↓
-NumPy & Pandas
-     ↓
-Data Visualization
-     ↓
-Statistics
-     ↓
-Machine Learning
-     ↓
-AI / ML Projects
+ Python & SQL ──► NumPy & Pandas ──► Data Visualization ──► Statistics
+                                                                │
+ AI / ML Projects ◄── MLOps (Docker, CI/CD) ◄── NLP & RAG ◄── Machine Learning
+```
+
+---
+
+## 🤝 Let's Connect
+
+<div align="center">
+
+[![GitHub](https://img.shields.io/badge/GitHub-Mashoodkasu0306-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Mashoodkasu0306)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/YOUR-LINKEDIN-ID)
+[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR-EMAIL@example.com)
+
+*⭐ If you like my projects, drop a star. Always open to collaboration and internship opportunities!*
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer" width="100%"/>
+
+</div>
