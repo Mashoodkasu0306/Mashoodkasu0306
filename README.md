@@ -145,7 +145,7 @@ A Django full-stack web application for managing a coaching institute.
 ![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS](https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3&logoColor=white)
 
-[🔗 View Repository]([https://github.com/Mashoodkasu0306/](https://github.com/Sushilv-49/Coaching_management_system.git))
+[🔗 View Repository](https://github.com/Sushilv-49/Coaching_management_system.git)
 
 </td>
 <td width="50%" valign="top">
