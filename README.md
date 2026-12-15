@@ -18,7 +18,7 @@
 ## 👨‍💻 About Me
 
 I'm a **Data Analyst Intern** and a Computer Science (AI & ML) student with a strong interest in **Data Analysis, Machine Learning and Python development**.
-I work with real-world datasets and build projects end to end, from raw data and SQL to models and dashboards.
+I work with real-world datasets and build projects end to end, from raw data and SQL to models, dashboards and deployment pipelines.
 
 | | |
 |---|---|
@@ -27,7 +27,7 @@ I work with real-world datasets and build projects end to end, from raw data and
 | 🔭 **Building now** | Retail Pulse (E-Commerce Intelligence) and MediCompare (Medicine Comparison PWA) |
 | 🌱 **Learning** | Machine Learning, NLP & RAG, SQL / PostgreSQL, FastAPI, MLOps basics |
 | 👯 **Open to collaborate on** | Data Science, AI/ML and Python projects with real datasets |
-| 💬 **Ask me about** | Python, SQL, Django, Data Analysis, Full-Stack Development |
+| 💬 **Ask me about** | Python, SQL, Django, Data Analysis, Docker & CI/CD |
 
 ---
 
@@ -94,15 +94,19 @@ A PWA to find composition-equivalent medicines, compare price per unit, and ask 
 <td width="50%" valign="top">
 
 ### 🌐 Campus_Link
-A LinkedIn-style networking platform for colleges.
+A LinkedIn-style networking platform for colleges, built for mobile and web.
 
 - 👤 Student profiles
 - 🤝 Connections
 - 🔐 Authentication
-- 📱 Mobile and web application
+- 📱 Mobile app (Flutter) and 🌐 web app (React)
+- ⚙️ Kotlin backend
+- 👥 Team project
 
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
 ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
+![Android Studio](https://img.shields.io/badge/Android_Studio-3DDC84?style=flat-square&logo=androidstudio&logoColor=white)
 
 [🔗 View Repository](https://github.com/Sushilv-49/Campus_Link)
 
@@ -125,6 +129,45 @@ A banking web application with secure account handling.
 
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🎓 Coaching Management System
+A Django full-stack web application for managing a coaching institute.
+
+- 🖥️ Full-stack web app (frontend + backend)
+- 🗄️ Database-driven management of records
+- 🔐 Authentication and role-based access
+- 👥 Team project
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
+![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3&logoColor=white)
+
+[🔗 View Repository]([https://github.com/Mashoodkasu0306/](https://github.com/Sushilv-49/Coaching_management_system.git))
+
+</td>
+<td width="50%" valign="top">
+
+### ⚙️ Student Task Organizer
+An end-to-end **DevOps pipeline** project, from code commit to a running container.
+
+- 🐍 Flask app with SQLite for task management
+- 🐳 Containerised with Docker (persistent volume)
+- 🔁 Jenkins CI/CD pipeline with Poll SCM
+- ☸️ Deployment on Kubernetes
+- 🔀 Git & GitHub workflow
+
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
+
+[🔗 View Repository](https://github.com/Mashoodkasu0306/student-task-organizer)
+
+</td>
+</tr>
 </table>
 
 ---
@@ -139,7 +182,7 @@ A banking web application with secure account handling.
 
 **Web & Frameworks**
 
-<img src="https://skillicons.dev/icons?i=django,react,tailwind,fastapi,flutter" />
+<img src="https://skillicons.dev/icons?i=django,flask,react,tailwind,fastapi,flutter" />
 
 **Data Analysis & ML**
 
@@ -151,11 +194,11 @@ A banking web application with secure account handling.
 
 **Databases**
 
-<img src="https://skillicons.dev/icons?i=mysql,postgres" />
+<img src="https://skillicons.dev/icons?i=mysql,postgres,sqlite" />
 
 **Tools & DevOps**
 
-<img src="https://skillicons.dev/icons?i=git,github,githubactions,docker,vscode,jira" />
+<img src="https://skillicons.dev/icons?i=git,github,githubactions,docker,kubernetes,jenkins,linux,vscode,jira" />
 <img src="https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white" />
 <img src="https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white" />
 
@@ -195,8 +238,8 @@ A banking web application with secure account handling.
 <div align="center">
 
 [![GitHub](https://img.shields.io/badge/GitHub-Mashoodkasu0306-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Mashoodkasu0306)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/YOUR-LINKEDIN-ID)
-[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR-EMAIL@example.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mashood-kasu/)
+[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mashoodkasu23@gmail.com)
 
 *Open to collaboration, data projects and internship opportunities.*
 
